@@ -1,5 +1,10 @@
 # wkhtmltopdf (A CFML/Coldbox Wrapper) Version History
 
+## v1.2.1 (December 28, 2026)
+
+* Fixed `toPDF()` and `toPDFMultiple()` failing on BoxLang with "Method 'getPDFURL' not found"
+* Fixed PDF responses failing on BoxLang with "Error getting method [toByteArray]" when Lucee compatibility is off
+
 ## v1.2.0 (September 16, 2025)
 
 * Added support to specify the HTTP timeout
