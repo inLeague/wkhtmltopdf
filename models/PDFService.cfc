@@ -172,12 +172,10 @@ component {
                 detail = 'Attempted wkhtmltopdf connection to ' & getPDFURL()
             )                    
         }
-        else if ( !isLucee() ) { // ACF needs us to run toByteArray() on the response
-            return arguments.response.getData().toByteArray();
-        }
-        
-        return arguments.response.getData();
 
+        // Adobe ColdFusion returns a stream object that has to be converted; other engines return the binary itself.
+        var data = arguments.response.getData();
+        return isBinary( data ) ? data : data.toByteArray();
     }
 
     public wkhtmltopdf.models.PDFRequest function toPDFRequest( 
