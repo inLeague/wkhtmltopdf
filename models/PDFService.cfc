@@ -112,7 +112,7 @@ component {
         };
 
          return sendToPDFService(
-            endpoint = this.getPDFURL(),
+            endpoint = getPDFURL(),
             body = local.requestArgs,
             retries = arguments.retries,
             timeout = arguments.timeout
@@ -147,7 +147,7 @@ component {
         };
 
           return sendToPDFService(
-            endpoint = this.getPDFURL(),
+            endpoint = getPDFURL(),
             body = local.requestArgs,
             retries = arguments.retries,
             timeout = arguments.timeout
